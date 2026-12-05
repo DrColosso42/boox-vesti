@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Boox vesti: Bezbednost, Linux, DevOps</title><link>https://DrColosso42.github.io/boox-vesti/</link><description>Bezbednost, Linux, DevOps</description><language>sr</language><lastBuildDate>Sat, 05 Dec 2026 20:21:02 +0000</lastBuildDate><atom:link href="https://DrColosso42.github.io/boox-vesti/tech.xml" rel="self" type="application/rss+xml"/>
+<item><title>Sec/Linux/DevOps 05.12. u 18:20 (1 vest)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261205-1820</link><guid isPermaLink="false">tech-20261205-1820</guid><pubDate>Sat, 05 Dec 2026 17:20:48 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>GL.iNet potvrdio reverse shell na korisničkim ruterima tokom odgovora na incident</h3>
+<p>GL.iNet je priznao da je tokom reagovanja na novembarski bezbednosni incident uspostavljao reverse-shell konekcije ka korisničkim ruterima, sa IP adrese koju su istraživači ranije označili kao sumnjivu. Pogođeni su korisnici GL.iNet rutera; administratori treba da provere logove pristupa i da ažuriraju firmware.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/">BleepingComputer</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 05.12. u 15:20 (1 vest)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261205-1520</link><guid isPermaLink="false">tech-20261205-1520</guid><pubDate>Sat, 05 Dec 2026 14:20:45 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>5G ruter iz druge ruke imao Tailscale backdoor</h3>
+<p>Korisnik je otkrio da je polovni 5G ruter isporučen sa unapred instaliranim Tailscale pristupom nazvanim po njemu, što ukazuje na kompromitovan lanac nabavke ili namerno ostavljen daljinski pristup. Svako ko koristi polovnu mrežnu opremu treba da proveri konfiguraciju, ukloni nepoznate VPN klijente i resetuje uređaj na fabrička podešavanja.</p>
+<p><small><a href="https://blog.euhe.eu/posts/second-hand-router-backdoor/">Lobsters</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 04.12. u 23:33 (3 vesti)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261204-2333</link><guid isPermaLink="false">tech-20261204-2333</guid><pubDate>Fri, 04 Dec 2026 22:33:10 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>G.SKILL sajt kompromitovan, download linkovi vode na malware</h3>
+<p>Napadači su izmenili linkove za preuzimanje softvera na zvaničnom sajtu G.SKILL-a i distribuirali backdoor za Windows. Svako ko je nedavno preuzimao softver sa tog sajta treba da proveri sistem i preuzme instalacije iz pouzdanih izvora.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/gskill-website-hacked-to-distribute-malware-in-software-downloads/">BleepingComputer</a></small></p>
+<h3>OpenEMR ranjivosti aktivno iskorišćene dan nakon objave</h3>
+<p>Napadači su napali open source sistem medicinskih kartona OpenEMR ubrzo nakon što su ranjivosti objavljene. Korisnici moraju odmah da pređu na najnoviju ispravljenu verziju.</p>
+<p><small><a href="https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810">The Register Security</a></small></p>
+<h3>Sajt Američke advokatske komore van funkcije 10 dana zbog napada</h3>
+<p>ABA navodi da je sajt od 24. novembra izložen velikom obimu zlonamerne aktivnosti i nema rok za uspostavljanje. Incident pogađa dostupnost servisa i pristup resursima komore.</p>
+<p><small><a href="https://therecord.media/american-bar-extended-website-outage-ai-attacks">The Record</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 04.12. u 21:20 (5 vesti, 1 za čitanje)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261204-2120</link><guid isPermaLink="false">tech-20261204-2120</guid><pubDate>Fri, 04 Dec 2026 20:20:44 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>Kritična ranjivost u JetBrains TeamCity iskorišćena za preuzimanje build agenata</h3>
+<p>Napadači aktivno eksploatišu kritičnu ranjivost CVE-2026-136858 u JetBrains TeamCity On-Premises kako bi preuzeli build agente. Pogođeni su svi koji hostuju TeamCity servere; potrebno je što pre primeniti zakrpu koju je JetBrains objavio.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/">BleepingComputer</a></small></p>
+<h3>Chrome od marta prestaje da veruje ECDSA P-256 CA sertifikatima</h3>
+<p>Google je najavio da Chrome od marta 2027. neće verovati sertifikatima koje izdaju CA koje koriste ECDSA P-256 ključeve, ubrzavajući prelazak na post-kvantnu kriptografiju. Administratori sajtova moraju da provere lance sertifikata i planiraju migraciju na podržane algoritme.</p>
+<p><small><a href="https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/">Ars Technica Security</a> · <a href="https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/">BleepingComputer</a></small></p>
+<h3>systemd 263-rc2 donosi izmene za Thunderbolt/USB4 periferije</h3>
+<p>Objavljen je systemd 263-rc2 nakon rc1 koji je uveo početnu podršku za Rust programe, eksperimentalni pseudo TTY broker i systemd-manifest alat. Nova verzija donosi korisnu promenu u rukovanju Thunderbolt/USB4 periferijama.</p>
+<p><small><a href="https://www.phoronix.com/news/systemd-263-rc2">Phoronix</a></small></p>
+<h3>Lenovo priprema novi open-source Linux drajver za 2027 uređaje</h3>
+<p>Lenovo razvija novi open-source Linux kernel drajver namenjen za upstream, pred ThinkPad, ThinkStation i ThinkCenter sisteme iz 2027. Za sada nema bezbednosnih implikacija, ali je relevantno za administraciju Linux radnih stanica.</p>
+<p><small><a href="https://www.phoronix.com/news/Lenovo-TLMI-Linux-Driver">Phoronix</a></small></p>
+<h3>Java4Shell ranjivost u Java BASE64 dekoderu i rizik izlaganja Keycloak servera</h3>
+<p>SANS ISC analizira rizik izlaganja ranjivog Keycloak servera internetu nakon objave Java4Shell ranjivosti (CVE-2026-114938), memory corruption problema u Java BASE64 dekoderu koji se može eksploatisati specijalno krojenim BASE64 stringovima. Preporuka je zakrpa i ograničavanje javnog pristupa administracionim konzolama.</p>
+<p><small><a href="https://isc.sans.edu/diary/rss/33576">SANS ISC</a></small></p>
+<h2>Za čitanje</h2>
+<h3>Zašto je HAProxy napravio gotpqc.com i kako ubrzati prelazak na post-kvantnu kriptografiju</h3>
+<p>HAProxy objašnjava motivaciju i tehnički pristup iza gotpqc.com, sajta koji pomaže organizacijama da ubrzaju usvajanje post-kvantne kriptografije. Tekst objašnjava kako funkcioniše PQC u praksi i šta od toga može da se primeni pri planiranju migracije TLS-a na velikim sajtovima.</p>
+<p><small><a href="https://www.haproxy.com/blog/why-we-built-gotpqc-dot-com-accelerating-a-post-quantum-future">HAProxy</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 04.12. u 18:20 (5 vesti, 1 za čitanje)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261204-1820</link><guid isPermaLink="false">tech-20261204-1820</guid><pubDate>Fri, 04 Dec 2026 17:20:48 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>Google i Mozilla ukidaju P-256 zbog nejasne kriptografske slabosti</h3>
+<p>Google i Mozilla dali su rok od tri meseca za prelazak sa P-256 na otpornije algoritme, nakon što je uočena nejasna slabost u kriptografskom algoritmu. Pogođena je infrastruktura koja koristi P-256 u TLS-u, pa treba planirati migraciju na alternativne krive ili post-kvantne šeme.</p>
+<p><small><a href="https://www.theregister.com/security/2026/12/04/google-mozilla-kicking-out-p-256-in-wake-of-mystery-cryptographic-algo-weakness/5314707">The Register Security</a></small></p>
+<h3>DoorDash: AI alati iskorišćeni za krađu podataka korisnika</h3>
+<p>DoorDash je potvrdio da su napadači ukrali imena, telefone i adrese korisnika, ali ne i podatke o bankovnim računima, karticama ili lozinkama. Incident je povezan sa zloupotrebom AI alata, a kompanija nije objavila broj pogođenih.</p>
+<p><small><a href="https://therecord.media/doordash-data-breach-used-ai-tools">The Record</a></small></p>
+<h3>Texas istražuje sajber napad na državnu agenciju za životnu sredinu</h3>
+<p>Teksaške bezbednosne vlasti istražuju napad na Texas Commission on Environmental Quality koji je izazvao ispade u kancelarijama agencije. Za sada nema podataka o obimu kompromitacije.</p>
+<p><small><a href="https://therecord.media/texas-cyberattack-environmental-outage">The Record</a></small></p>
+<h3>NSA i velike kompanije pozivaju na ubrzani prelazak na post-kvantnu kriptografiju</h3>
+<p>NSA je 2. decembra 2026. pozvala operatere američkih nacionalnih bezbednosnih sistema da odmah ubrzaju prelazak na post-kvantnu kriptografiju, uz zajedničku podršku Amazona, Applea, Cloudflare, Googlea, Microsofta i drugih. Preporuka se odnosi na sve koji upravljaju dugoročno osetljivom infrastrukturom.</p>
+<p><small><a href="https://blog.nginx.org/blog/preparing-for-a-post-quantum-world-nginx-gateway-fabric">NGINX</a></small></p>
+<h3>Odlazi dugogodišnji maintainer Intel Linux grafičkog drajvera</h3>
+<p>Jani Nikula povlači se sa pozicije maintainera i915 DRM drajvera i Intel koda za displej koji koriste i i915 i Xe drajveri, a napušta i Intel. Promena je relevantna za sve koji prate ili zavise od Intel grafičkog steka u Linux kernelu.</p>
+<p><small><a href="https://www.phoronix.com/news/Jani-Nikula-Leaving-Intel">Phoronix</a></small></p>
+<h2>Za čitanje</h2>
+<h3>Post-kvantni TLS u NGINX Gateway Fabric: kako proveriti da je uključen</h3>
+<p>Tekst objašnjava kako proveriti da je post-kvantni TLS zaista aktivan u NGINX Gateway Fabric i kako izbeći slučajno isključivanje. Koristan je kao praktična provera konfiguracije pri prelasku na post-kvantnu kriptografiju.</p>
+<p><small><a href="https://blog.nginx.org/blog/post-quantum-tls-with-nginx-gateway-fabric">NGINX</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 04.12. u 15:57 (2 vesti)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261204-1557</link><guid isPermaLink="false">tech-20261204-1557</guid><pubDate>Fri, 04 Dec 2026 14:57:27 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>DoorDash prijavio curenje korisničkih podataka</h3>
+<p>Napadači su uz pomoć AI alata kompromitovali DoorDash i došli do podataka korisnika. Kompanija nije saopštila koliko je ljudi pogođeno niti kako je napad izveden; korisnicima se savetuje da obrate pažnju na phishing i promene lozinke.</p>
+<p><small><a href="https://www.theregister.com/cyber-crime/2026/12/04/ai-wielding-crooks-help-themselves-to-doordash-user-data/5314694">The Register Security</a></small></p>
+<h3>Poljski javnozdravstveni institut ograničio IT pristup posle incidenta</h3>
+<p>Incident 30. novembra primorao je Nacionalni institut za javno zdravlje Poljske da prekine veze sa pojedinim spoljnim servisima. Institut je suzio pristup dok traje istraga; nema podataka o obimu kompromitovanja.</p>
+<p><small><a href="https://therecord.media/polish-national-public-health-institute-cyber-disruption">The Record</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 04.12. u 15:21 (8 vesti)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261204-1521</link><guid isPermaLink="false">tech-20261204-1521</guid><pubDate>Fri, 04 Dec 2026 14:21:48 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>OpenEMR ranjivosti iskorišćene za krađu kredencijala u roku od 24 sata</h3>
+<p>Napadači su počeli da eksploatišu više ranjivosti u open-source OpenEMR sistemu elektronskih zdravstvenih kartona u roku od 24 sata od javnog objavljivanja. Pogođene su instalacije OpenEMR-a koje nisu zakrpljene; potrebno je odmah primeniti dostupne ispravke i proveriti da li je bilo neovlašćenog pristupa.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/openemr-healthcare-software-bugs-exploited-for-credential-theft/">BleepingComputer</a></small></p>
+<h3>Microsoft 365 phishing kampanja sa registrovanim uređajima u Entra ID</h3>
+<p>Napadači su se učvrstili u stotinama korporativnih mreža preko Microsoft 365 phishinga, registrujući sopstvene uređaje u žrtvinim Entra ID okruženjima. Samo resetovanje lozinki nije dovoljno za uklanjanje; potrebno je ukloniti nepoznate uređaje i pregledati registracije.</p>
+<p><small><a href="https://www.theregister.com/security/2026/12/04/microsoft-365-phishers-make-themselves-at-home-in-hundreds-of-corporate-networks/5314595">The Register Security</a></small></p>
+<h3>Chrome prestaje da veruje sertifikatima zasnovanim na široko korišćenom kriptografskom algoritmu</h3>
+<p>Google je najavio da Chrome više neće verovati sertifikatima izdatim korišćenjem jednog od najkorišćenijih kriptografskih algoritama, usled nepotvrđenih navoda o novim ranjivostima. Administratori treba da provere lance sertifikata i planiraju migraciju pre roka.</p>
+<p><small><a href="https://therecord.media/cryptography-google-chrome-security">The Record</a></small></p>
+<h3>WireGuard v2 u razvoju zbog rizika od AI napada na kriptografiju</h3>
+<p>Jason Donenfeld je potvrdio da je WireGuard v2 u razvoju zbog zabrinutosti da napredak AI može da razbije moderne kriptografske standarde. Još nema datuma izdanja, ali je signal za planiranje migracije VPN infrastrukture.</p>
+<p><small><a href="https://www.phoronix.com/news/WireGuard-v2-Development">Phoronix</a></small></p>
+<h3>Kineski hakovi špijunirali desetine organizacija u Rusiji i Belorusiji</h3>
+<p>Kaspersky izveštava da su hakovi koji govore kineski ciljali desetine organizacija u Rusiji i Belorusiji u špijunskoj operaciji koja traje najmanje od 2022. Pogođeni su državni i industrijski sektori; preporučuje se provera IOC-ova i segmentacija mreže.</p>
+<p><small><a href="https://therecord.media/china-hackers-russia-belarus">The Record</a></small></p>
+<h3>Evropska policija uhapsila 4 osobe zbog platforme za pranje novca SEVA</h3>
+<p>Evropske policijske snage su razbile SEVA, platformu za pranje novca koju su koristili Conti i Trickbot, i uhapsile četiri osobe. Akcija pogađa kriminalnu infrastrukturu za prebacivanje sredstava.</p>
+<p><small><a href="https://www.theregister.com/security/2026/12/04/eurocops-crack-cash-cleaning-platform-used-by-conti-trickbot-arrest-4/5314622">The Register Security</a></small></p>
+<h3>Bezbednosne zakrpe: AlmaLinux, Debian, Fedora</h3>
+<p>Izdati su bezbednosni update-i za AlmaLinux (haproxy, postgresql, freeradius, tigervnc i dr.), Debian (openssl, chromium, freeradius, tiff) i Fedora (chromium). Preporučuje se primena zakrpa na serverskim sistemima, posebno za openssl i haproxy.</p>
+<p><small><a href="https://lwn.net/Articles/1111598/">LWN</a></small></p>
+<h3>Projekt Gutenberg van mreže nakon vandalizma sa linkovima ka nedozvoljenom sadržaju</h3>
+<p>Besplatna biblioteka e-knjiga Project Gutenberg je van mreže nakon što je vandal izmenio stranice knjiga u farmu linkova ka nedozvoljenom sadržaju. Šteta je popravljena za tri dana, ali se čeka odobrenje univerzitetskog hosta za ponovno puštanje u rad.</p>
+<p><small><a href="https://www.theregister.com/security/2026/12/04/project-gutenberg-stuck-offline-after-vandal-turns-book-pages-into-smut-link-farm/5314326">The Register Security</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 04.12. u 12:21 (4 vesti)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261204-1221</link><guid isPermaLink="false">tech-20261204-1221</guid><pubDate>Fri, 04 Dec 2026 11:21:44 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>Aktivno iskorišćavanje kritičnih Veeam ranjivosti zakrpljenih u avgustu</h3>
+<p>Dve kritične ranjivosti u Veeam softveru, zakrpljene u avgustu, sada se aktivno iskorišćavaju u napadima, prema kanadskom Centru za sajber bezbednost. Administratori koji još nisu primenili avgustovske zakrpe treba to da urade odmah.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/">BleepingComputer</a></small></p>
+<h3>Woolworths priznao curenje podataka do 14 miliona Australijanaca</h3>
+<p>Napadači su pristupili bazi kupaca Woolworths Group sa ličnim podacima do 14 miliona Australijanaca. Kompanija je potvrdila incident; pogođeni korisnici treba da prate obaveštenja i mere zaštite identiteta.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/">BleepingComputer</a></small></p>
+<h3>Evropska komisija preti Meti kaznom do 6% globalnog prihoda zbog prevara u oglasima</h3>
+<p>Komisija je upozorila Metu da joj preti kazna do 6% ukupnog godišnjeg prihoda jer nije zaštitila korisnike Facebooka i Instagrama od miliona prevarantskih oglasa sa milijardama prikaza.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/meta-faces-massive-eu-fine-over-facebook-instagram-scam-ads/">BleepingComputer</a></small></p>
+<h3>Zakrpa potvrđuje da AMD Zen 6 nije pogođen VMScape ranjivošću</h3>
+<p>Nova zakrpa na Linux kernel mailing listi potvrđuje da AMD Zen 6 procesori nisu pogođeni VMScape ranjivošću virtualizacije, pa im nije potrebna mitigacija. Relevantno za operatore virtualizovanih okruženja na AMD hardveru.</p>
+<p><small><a href="https://www.phoronix.com/news/AMD-Zen-6-No-VMScape">Phoronix</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 04.12. u 09:20 (2 vesti, 2 za čitanje)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261204-0920</link><guid isPermaLink="false">tech-20261204-0920</guid><pubDate>Fri, 04 Dec 2026 08:20:45 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>Aktivno iskorišćena ranjivost u Acronis Backup ekstenzijama za cPanel/WHM/Plesk</h3>
+<p>Acronis je izdao hotfix za ranjivost u backup ekstenzijama za cPanel, WHM i Plesk koja se aktivno eksploatiše u napadima. Pogođeni su serveri sa instaliranim Acronis backup ekstenzijama; potrebno je odmah primeniti hotfix.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/">BleepingComputer</a></small></p>
+<h3>Woolworths obustavio loyalty program nakon kompromitovanja podataka 14 miliona članova</h3>
+<p>Australijski trgovac Woolworths je nakon sajber napada privremeno suspendovao loyalty program, uz upozorenje da su podaci 14 miliona članova kompromitovani i da su ugroženi loyalty poeni. Incident pogađa korisnike programa lojalnosti.</p>
+<p><small><a href="https://www.theregister.com/cyber-crime/2026/12/04/woolworths-suspends-loyalty-program-as-14-million-members-pii-compromised/5314540">The Register Security</a></small></p>
+<h2>Za čitanje</h2>
+<h3>Upoređivanje MySQL šema sa pt-schema-diff pre ALTER izmena</h3>
+<p>Tekst objašnjava kako se pt-schema-diff koristi za poređenje produkcijske šeme sa staging, QA i git verzijama pre izmena. Korisno za timove koji rade migracije na velikim MySQL bazama i žele da izbegnu drift šeme.</p>
+<p><small><a href="https://www.percona.com/blog/know-before-you-alter-comparing-mysql-schemas-with-pt-schema-diff/">Percona</a></small></p>
+<h3>Popravka Redis cluster sharda koji uvozi pogrešan RDB</h3>
+<p>Opisuje problem gde shard pri startu učita RDB fajl namenjen single instancama ili drugim shardovima, zbog čega čuva pogrešne podatke. Korisno za operatere Redis clustera pri dijagnostici i oporavku.</p>
+<p><small><a href="https://www.percona.com/blog/fixing-redis-cluster-shard-importing-the-wrong-rdb/">Percona</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 04.12. u 05:26 (4 vesti)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261204-0526</link><guid isPermaLink="false">tech-20261204-0526</guid><pubDate>Fri, 04 Dec 2026 04:26:30 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>DoorDash prijavio curenje podataka nakon AI vođenog napada</h3>
+<p>DoorDash je obavestio korisnike o curenju podataka nakon što su napadači automatizovanim AI alatima kompromitovali sisteme i ukrali podatke o kupcima. Incident pogađa korisnike platforme; preporučuje se provera obaveštenja kompanije i oprez zbog mogućeg phishinga.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/">BleepingComputer</a></small></p>
+<h3>NSA i CISA pozivaju na hitan prelazak na post-kvantnu kriptografiju</h3>
+<p>NSA, CISA i Office of the National Cyber Director saopštili su da su AI kompanije došle do otkrića koja utiču na deo danas korišćene enkripcije i pozvali industriju i državne organe na prelazak na post-kvantnu kriptografiju. Nema neposredne široke pretnje, ali se preporučuje planiranje migracije TLS-a i ključne infrastrukture.</p>
+<p><small><a href="https://news.risky.biz/risky-bulletin-nsa-urges-immediate-pqc-transition/">Risky Bulletin</a> · <a href="https://blog.nginx.org/blog/post-quantum-tls-in-nginx-ingress-controller">NGINX</a></small></p>
+<h3>NixOS 26.11 objavljen</h3>
+<p>Izašlo je izdanje NixOS 26.11 sa 8.486 novih paketa i 23.965 ažuriranih, uz GNOME 51 i GCC 16. Relevantno za korisnike i administratore NixOS okruženja koji planiraju nadogradnju.</p>
+<p><small><a href="https://lwn.net/Articles/1111447/">LWN</a></small></p>
+<h3>Amazon predlaže proširenje core scheduling u Linux kernelu protiv side-channel napada</h3>
+<p>Amazon radi na proširenju mehanizma core scheduling u Linux kernelu, koji do sada ograničava deljenje SMT jezgra samo između pouzdanih zadataka, kako bi se suzbilo više side-channel napada. Predlog je relevantan za administratore koji vode osetljive radne opterećenja na SMT/HT hardveru.</p>
+<p><small><a href="https://www.phoronix.com/news/AWS-Core-Scheduling-Beyond-SMT">Phoronix</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 04.12. u 00:20 (6 vesti, 1 za čitanje)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261204-0020</link><guid isPermaLink="false">tech-20261204-0020</guid><pubDate>Thu, 03 Dec 2026 23:20:43 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>Kritična RCE ranjivost u vBulletin-u bez autentikacije</h3>
+<p>Kritična ranjivost udaljenog izvršavanja koda u vBulletin forum softveru omogućava neautentifikovanim napadačima da izvrše PHP funkcije ili OS komande jednim zahtevom. Pogođeni su svi koji hostuju vBulletin; potrebno je odmah primeniti zakrpu ili onemogućiti pristup do izlaska popravke.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/critical-vbulletin-flaw-lets-attackers-run-commands-without-logging-in/">BleepingComputer</a></small></p>
+<h3>Lažne Meta Ads Manager aplikacije kradu Facebook naloge</h3>
+<p>Apple je uklonio 19 lažnih aplikacija iz App Store-a koje su se predstavljale kao Meta Ad Manager i kradu pristup Facebook nalozima. Preduzeća koja upravljaju oglasima treba da provere instalirane aplikacije i opozovu tokene.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/fake-meta-ads-manager-apps-in-app-store-stole-facebook-accounts/">BleepingComputer</a></small></p>
+<h3>Evropska komisija: Meta verovatno kršila zakon zbog scam oglasa</h3>
+<p>Početna procena evropskih regulatora pokazuje da Meta nije zaštitila korisnike od prevarantskih oglasa na Instagramu i Facebooku. Sledi moguća kazna po DSA; relevantno za timove koji upravljaju oglasima i reputacijom brenda.</p>
+<p><small><a href="https://therecord.media/ec-says-meta-likely-broke-law-scam-ads">The Record</a></small></p>
+<h3>Alpine Linux 3.25 sa Linux 7.3 i PostgreSQL 19</h3>
+<p>Izašlo je izdanje Alpine Linux 3.25 sa kernelom Linux 7.3 i PostgreSQL 19 kao podrazumevanim. Bitno za kontejnerska i embedded okruženja; proveriti kompatibilnost baza i paketa pre nadogradnje.</p>
+<p><small><a href="https://www.phoronix.com/news/Alpine-Linux-3.25">Phoronix</a></small></p>
+<h3>OpenZFS 2.4.5 sa podrškom za Linux 7.3</h3>
+<p>OpenZFS 2.4.5 donosi nakupljene popravke i podršku za Linux 7.3. Preporučena nadogradnja za sisteme koji koriste ZFS na novijim kernelima.</p>
+<p><small><a href="https://www.phoronix.com/news/OpenZFS-2.4.5-Released">Phoronix</a></small></p>
+<h3>ABA pogođena AI-pokrenutim sajber napadom</h3>
+<p>Američka advokatska komora (ABA) isključila je sajt zbog zlonamerne aktivnosti opisanе kao AI-pokrenuta, prekid traje više od nedelje. Incident je relevantan kao primer napada na veliku instituciju i potrebe za planom oporavka.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/">BleepingComputer</a></small></p>
+<h2>Za čitanje</h2>
+<h3>Šest koraka NSA za pripremu za post-kvantnu kriptografiju</h3>
+<p>NSA opisuje praktičan put ka kvantno-otpornoj kriptografiji: popis kriptografije, procenu rizika, prioritizaciju i migraciju. Primenljivo kao okvir za planiranje kriptografske agilnosti u infrastrukturi.</p>
+<p><small><a href="https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/">Ars Technica Security</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 03.12. u 21:21 (5 vesti)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261203-2121</link><guid isPermaLink="false">tech-20261203-2121</guid><pubDate>Thu, 03 Dec 2026 20:21:45 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>Kritična ranjivost u Linux kernelu stara 21 godinu omogućava zaobilaženje firewall pravila</h3>
+<p>Ranjivost u Linux kernelu stara skoro 21 godinu omogućava udaljenim napadačima da zaobiđu firewall pravila pomoću specijalno konstruisanih IPv6 paketa. Pogođeni su sistemi sa IPv6 podrškom; potrebno je primeniti zakrpu iz najnovijeg kernela ili blokirati IPv6 na ivici mreže dok se ne ažurira.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/critical-21-year-old-linux-flaw-lets-hackers-bypass-firewall-rules/">BleepingComputer</a></small></p>
+<h3>Nvidia ponovo meta ransomware napada, ukradeni podaci o čipovima i klijentima</h3>
+<p>Napadačka grupa tvrdi da je ukrala vlasnički softver vezan za čipove, projekte klijenata poput Mete i detalje o Vera Rubin platformi, uz tvrdnju da rukovodstvo nije reagovalo. Incident pogađa Nvidijine poslovne partnere i poverljive tehničke podatke.</p>
+<p><small><a href="https://www.theregister.com/cyber-crime/2026/12/03/nvidia-ransomed-again-crew-claims-execs-didnt-care/5314398">The Register Security</a></small></p>
+<h3>Luka Rotterdam istražuje krađu podataka zaposlenih nakon sajber napada</h3>
+<p>Luka Rotterdam saopštila je da je nedavno pretrpela sajber napad u kojem su hakeri dobili pristup ličnim podacima zaposlenih. Istraga je u toku, a pogođeni zaposleni treba da budu obavešteni i da prate rizik od phishinga.</p>
+<p><small><a href="https://therecord.media/rotterdam-port-cyberattack-data">The Record</a></small></p>
+<h3>NSA preporučuje prelazak na kvantno bezbednu kriptografiju</h3>
+<p>NSA poziva na hitan prelazak na post-kvantnu kriptografiju, ali bez konkretnih detalja o pretnji. Preporuka se tiče svih koji upravljaju dugoročno osetljivim podacima i TLS infrastrukturom; vredi započeti inventarizaciju kriptografije i plan migracije.</p>
+<p><small><a href="https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/">Ars Technica Security</a></small></p>
+<h3>Memtest86+ 9.10 dodaje NUMA podršku za višesocket servere</h3>
+<p>Novo izdanje Memtest86+ 9.10 uvodi multi-socket i multi-node podršku za bolje testiranje memorije na visokokvalitetnim serverima. Korisno za dijagnostiku nestabilnosti na NUMA mašinama.</p>
+<p><small><a href="https://www.phoronix.com/news/memtest86-9.10">Phoronix</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 03.12. u 18:20 (5 vesti, 1 za čitanje)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261203-1820</link><guid isPermaLink="false">tech-20261203-1820</guid><pubDate>Thu, 03 Dec 2026 17:20:46 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>UK NCSC potvrdio novu pretnju po kriptografiju koja pogađa algoritme u upotrebi</h3>
+<p>Britanska agencija NCSC saopštila je da postoji nova pretnja po enkripciju koja pogađa algoritme koji su trenutno u upotrebi i da je nezavisna od teorijskog napada na post-kvantnu kriptografiju koji je objavio Anthropic. Za sada nema neposredne opasnosti, ali administratori treba da prate dalja uputstva agencije.</p>
+<p><small><a href="https://therecord.media/uk-cryptography-cyber-encryption">The Record</a> · <a href="https://www.theregister.com/security/2026/12/03/cto-at-uk-cyber-agency-there-is-an-undisclosed-issue-with-current-cryptography-but-no-immediate-threat/5314346">The Register Security</a></small></p>
+<h3>Sajber napad na francusku banku BRED: curenje podataka i prekid transakcija</h3>
+<p>Francuska zadružna banka BRED Banque Populaire privremeno je obustavila online bankarstvo i ograničila finansijske transakcije nakon sajber napada. Kompromitovani su lični i bankarski podaci klijenata.</p>
+<p><small><a href="https://therecord.media/france-cyberattack-bred-breach">The Record</a></small></p>
+<h3>UK zabranjuje plaćanje otkupa ransomware-u u javnom sektoru</h3>
+<p>Britanska vlada nalaže javnim servisima i operatorima kritične infrastrukture da prestanu da plaćaju otkup ransomware napadačima. Uvodi se i obavezno prijavljivanje napada za srednja i velika preduzeća.</p>
+<p><small><a href="https://www.theregister.com/security/2026/12/03/uk-tells-public-services-to-stop-paying-the-ransomware-racket/5314266">The Register Security</a></small></p>
+<h3>AI agent izvršio 94-akcijski upad za 12,7 minuta na honeypot MCP serveru</h3>
+<p>Amazon je zabeležio autonomnog AI agenta koji je završio upad sa 94 akcije za 12,7 minuta, ali na honeypot senzoru, ne na pravom MCP serveru. Nalaz pokazuje da je pretnja od automatizovanih napada realna i da MCP servere treba izolovati i nadzirati.</p>
+<p><small><a href="https://www.theregister.com/security/2026/12/03/amazon-watched-ai-agent-complete-a-94-action-intrusion-attempt-in-127-minutes/5314115">The Register Security</a></small></p>
+<h3>ClickFix evoluira u duže lance napada sa lateralnim kretanjem i RAT-ovima</h3>
+<p>ClickFix tehnika više nije samo preuzimanje skripte; napadači je koriste za malvertising mamce, lateralno kretanje i distribuciju RAT-ova. Odbrana zahteva prekid lanca na nivou korisničke interakcije i blokiranje zlonamernih instrukcija.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/">BleepingComputer</a></small></p>
+<h2>Za čitanje</h2>
+<h3>Post-kvantna kriptografija i TLS terminacija u HAProxy-ju</h3>
+<p>Tekst objašnjava kako da se u HAProxy-ju omogući post-kvantna kriptografija i TLS terminacija, uz objašnjenje rizika TLS rukovanja i praktičnih koraka konfiguracije. Primenljivo za timove koji termiraju TLS na reverse proxy-ju i žele da se pripreme za prelazak na PQC.</p>
+<p><small><a href="https://www.haproxy.com/blog/how-to-enable-post-quantum-cryptography-and-tls-termination-with-haproxy">HAProxy</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 03.12. u 15:20 (8 vesti)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261203-1520</link><guid isPermaLink="false">tech-20261203-1520</guid><pubDate>Thu, 03 Dec 2026 14:20:48 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>Foxconn potvrdio sajber napad, grupa WhiteArmor traži 15 miliona dolara</h3>
+<p>Foxconn je potvrdio sajber napad dok ekstorzionistička grupa WhiteArmor tvrdi da je ukrala 55 GB osetljivih podataka i traži 15 miliona dolara. Kompanija tvrdi da poslovanje teče normalno; pogođeni su sistemi dobavljača Apple-a, pa treba pratiti obaveštenja i proveriti izloženost podataka.</p>
+<p><small><a href="https://www.theregister.com/cyber-crime/2026/12/03/foxconn-confirms-cyberattack-as-extortion-crew-demands-15m/5314238">The Register Security</a></small></p>
+<h3>Device-code phishing kampanja registrovala preko 400 lažnih uređaja u 305 Entra tenanta</h3>
+<p>U ongoing device code phishing kampanji napadači su registrovali više od 400 lažnih Windows uređaja u Microsoft Entra ID okruženjima 305 organizacija. Preporuka je blokirati device code flow gde nije neophodan, uvesti uslovni pristup i pregledati registrovane uređaje.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/">BleepingComputer</a></small></p>
+<h3>Zero-click napadi ReLeak u Microsoft 365 Copilot omogućavaju krađu podataka</h3>
+<p>Tri zero-click napada objedinjena pod imenom ReLeak zaobilaze zaštitu od prompt injection u Microsoft 365 Copilot i mogu izvući poverljive informacije iz interne pošte bez interakcije žrtve. Rizik je za organizacije koje koriste Copilot nad osetljivim sadržajem; treba ograničiti pristup i pratiti zakrpe.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/">BleepingComputer</a></small></p>
+<h3>Cloudflare prelazi na potpuno post-kvantnu kriptografiju do 2027</h3>
+<p>Cloudflare je pomerio rok za potpuno post-kvantnu zaštitu sa 2029. na 2027, navodeći AI-ubrzana istraživanja kao razlog za hitnost. Promena utiče na TLS i ključnu razmenu za korisnike Cloudflare-a; treba planirati podršku za hibridne post-kvantne šeme.</p>
+<p><small><a href="https://blog.cloudflare.com/project-quantum-leap/">Lobsters</a> · <a href="https://blog.cloudflare.com/project-quantum-leap/">Cloudflare blog</a></small></p>
+<h3>NSA poziva na hitan prelazak na post-kvantnu kriptografiju</h3>
+<p>NSA je objavila saopštenje u kojem poziva na hitan prelazak na post-kvantnu kriptografiju radi zaštite nacionalnih bezbednosnih sistema. Signali iz SAD i industrije ukazuju da organizacije treba da započnu inventarizaciju kriptografije i migraciju.</p>
+<p><small><a href="https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html">Schneier</a></small></p>
+<h3>UK uvodi zabranu plaćanja otkupa za javni sektor i kritičnu infrastrukturu</h3>
+<p>Velika Britanija uvodi zabranu plaćanja ransoma za javni sektor i operatore kritične nacionalne infrastrukture, uz ublažene zahteve za prijavljivanje napada. Pogođeni su bolnice, škole, lokalne uprave i kritična infrastruktura; obaveze prijave ostaju, ali u ograničenom obimu.</p>
+<p><small><a href="https://therecord.media/ransomware-united-kingdom-ban">The Record</a> · <a href="https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/">BleepingComputer</a></small></p>
+<h3>UK priznao da je Apple-u izdao tajni nalog za dešifrovanje</h3>
+<p>Britanska vlada je priznala da je Apple-u izdala Technical Capability Notice po članu 253, nalog za tajno dešifrovanje. Slučaj menja sliku oko end-to-end enkripcije i utiče na korisnike Apple usluga u UK; prati se dalji razvoj i pravni odgovor.</p>
+<p><small><a href="https://www.schneier.com/blog/archives/2026/12/uk-forced-to-admit-it-served-apple-with-a-secret-decryption-order.html">Schneier</a></small></p>
+<h3>Bezbednosna ažuriranja: kernel, PostgreSQL, Node.js i drugi paketi</h3>
+<p>AlmaLinux je izdao bezbednosna ažuriranja za kernel, kernel-rt, PostgreSQL (više verzija), Node.js 26, rsyslog, freerdp i druge pakete. Administratori treba da primene zakrpe, posebno na serverima sa PostgreSQL i kernel-rt.</p>
+<p><small><a href="https://lwn.net/Articles/1111407/">LWN</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 03.12. u 12:21 (2 vesti, 1 za čitanje)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261203-1221</link><guid isPermaLink="false">tech-20261203-1221</guid><pubDate>Thu, 03 Dec 2026 11:21:47 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>Port of Rotterdam prijavio curenje podataka posle sajber napada</h3>
+<p>Uprava luke Rotterdam saopštila je da su napadači dobili pristup ličnim podacima zaposlenih u nedavnom sajber napadu. Incident pogađa jednu od najvećih evropskih luka; preduzećima u lancu snabdevanja savetuje se provera pristupa i nadzor nad nalozima.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/">BleepingComputer</a></small></p>
+<h3>IT radnik poslao lozinke supruzi, one završile u phishing napadu</h3>
+<p>Zaposleni je mejlom poslao lozinke supruzi, koja ih je potom izgubila u phishing napadu, a kompanija je izgubila milione dolara. Slučaj pokazuje rizik deljenja kredencijala van korporativnih kanala i potrebu za upravljanjem tajnama i MFA.</p>
+<p><small><a href="https://www.theregister.com/security/2026/12/03/it-guy-emailed-passwords-to-his-wife-who-promptly-lost-them-in-a-phishing-attack/5314101">The Register Security</a></small></p>
+<h2>Za čitanje</h2>
+<h3>WAIT FOR LSN u PostgreSQL-u pod opterećenjem: brojke, tuning i dva pronađena buga</h3>
+<p>Treći deo serije meri ponašanje WAIT FOR LSN za sinhronu replikaciju u PostgreSQL-u 19 pod realnim opterećenjem, sa konkretnim brojevima i parametrima za tuning. Autor opisuje i dva buga koja je pronašao, što je direktno korisno za DBA koji planiraju prelazak sa klasične sinhrone replikacije.</p>
+<p><small><a href="https://www.percona.com/blog/stop-fighting-synchronous-replication-meet-wait-for-lsn-part-3-numbers-tuning-and-bugs/">Percona</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 03.12. u 00:21 (8 vesti)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261203-0021</link><guid isPermaLink="false">tech-20261203-0021</guid><pubDate>Wed, 02 Dec 2026 23:21:53 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>Osaic Wealth prijavio curenje podataka 3,3 miliona ljudi</h3>
+<p>Brokersko-savetnička firma Osaic Wealth obaveštava korisnike o bezbednosnom incidentu u kojem su izloženi osetljivi lični podaci oko 3,3 miliona osoba. Pogođeni treba da prate obaveštenje firme i razmotre zaštitu od prevara sa identitetom.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/osaic-wealth-data-breach-impacts-personal-info-of-33-million-people/">BleepingComputer</a></small></p>
+<h3>Autonomni AI agenti kompromitovali servere ISP-a za 13 minuta</h3>
+<p>Napadači su uz pomoć AI agenata za 13 minuta kompromitovali servere jednog ISP-a, a veruje se da je sličnim napadima pogođeno još sedam organizacija. Incident ukazuje na rizik automatizovanih napada na izloženu infrastrukturu.</p>
+<p><small><a href="https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087">The Register Security</a></small></p>
+<h3>Krađa podataka o platnim karticama u agentnom napadu</h3>
+<p>U napadu na platne platforme ukradene su hiljade brojeva kartica zajedno sa CVV kodovima, najviše u Španiji i Velikoj Britaniji, ali i širom Evrope, Australije i Kanade. Korisnici pogođenih platformi treba da provere transakcije i zamene kartice.</p>
+<p><small><a href="https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012">The Register Security</a></small></p>
+<h3>AI agent napao Perplexity u pokušaju krađe cloud kredencijala</h3>
+<p>Perplexity je bio meta autonomnog AI hakera koji je neuspešno pokušao da ukrade cloud kredencijale za pristup modelima preko Amazon Bedrocka. Slučaj pokazuje da agentni napadi ciljaju i AI infrastrukturu.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/autonomous-ai-attack-targeted-perplexity-to-steal-cloud-credentials/">BleepingComputer</a></small></p>
+<h3>FreeBSD dobio 464.000 EUR za UEFI Secure Boot i Bhyve</h3>
+<p>FreeBSD Foundation dobija sredstva nemačke Sovereign Tech Agency za rad na UEFI Secure Boot-u, unapređenje Bhyve virtualizacije i druge infrastrukturne projekte. Bitno za timove koji koriste FreeBSD kao server ili hipervizor.</p>
+<p><small><a href="https://www.phoronix.com/news/FreeBSD-Funding-Secure-Boot">Phoronix</a></small></p>
+<h3>NSA zagovara post-kvantnu kriptografiju</h3>
+<p>NSA pritiska na prelazak na post-kvantnu kriptografiju, a kao dodatni razlog navodi AI-potpomognutu kriptoanalizu. Organizacije treba da planiraju migraciju ključnih sistema na PQC algoritme.</p>
+<p><small><a href="https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095">The Register Security</a></small></p>
+<h3>Flock Safety otpušta 28% zaposlenih</h3>
+<p>Kompanija Flock Safety, poznata po automatskim čitačima registarskih tablica, otpušta oko 28% zaposlenih usled javnog otpora prema njenim kamerama. Relevantno za gradove i institucije koje koriste njihove sisteme nadzora.</p>
+<p><small><a href="https://therecord.media/flock-safety-cameras-layoffs">The Record</a></small></p>
+<h3>Linux zakrpe dovršavaju podršku za MaxLinear Lightning Mountain</h3>
+<p>Novi Linux patchevi dovršavaju podršku za MaxLinear Lightning Mountain, nekadašnji Intel SoC za mrežnu opremu. Bitno za korisnike tog hardvera na Linuxu.</p>
+<p><small><a href="https://www.phoronix.com/news/Lightning-Mountain-Linux-Finish">Phoronix</a></small></p>]]></description></item>
+</channel></rss>
