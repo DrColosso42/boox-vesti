@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Boox vesti: Bezbednost, Linux, DevOps</title><link>https://DrColosso42.github.io/boox-vesti/</link><description>Bezbednost, Linux, DevOps</description><language>sr</language><lastBuildDate>Sat, 02 Jan 2027 11:31:24 +0000</lastBuildDate><atom:link href="https://DrColosso42.github.io/boox-vesti/tech.xml" rel="self" type="application/rss+xml"/>
+<item><title>Sec/Linux/DevOps 02.01. u 00:46 (6 vesti, 1 za čitanje)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20270102-0046</link><guid isPermaLink="false">tech-20270102-0046</guid><pubDate>Fri, 01 Jan 2027 23:46:56 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>Novi iOS exploit kit &quot;d0wnp0ur&quot; krade session kolačiće</h3>
+<p>Exploit kit &quot;d0wnp0ur&quot; se distribuira preko kompromitovanih sajtova i cilja ranjive iPhone uređaje, pokušavajući da ukrade session kolačiće i preuzme online naloge. Korisnicima se preporučuje ažuriranje iOS-a na najnoviju verziju i oprez pri posećivanju sumnjivih sajtova.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/new-ios-exploit-kit-d0wnp0ur-targets-iphones-to-steal-session-cookies/">BleepingComputer</a></small></p>
+<h3>Linux 7.5 pojačava zaštitu mrežnog koda od zlonamernih WiFi AP-ova</h3>
+<p>Linux 7.5 nastavlja hardening mrežnog podsistema i WiFi drajvera protiv zlonamernih pristupnih tačaka, sa nizom popravki koje su podstaknute i AI/LLM alatima. Promene se odnose na širok spektar WiFi drajvera i utiču na sve Linux sisteme koji koriste bežične mreže.</p>
+<p><small><a href="https://www.phoronix.com/news/Linux-7.5-More-Networking">Phoronix</a></small></p>
+<h3>systemd dokumentovao svoj bezbednosni model</h3>
+<p>Lennart Poettering je objavio dokumentaciju koja definiše šta se u systemd-u smatra bezbednosnom ranjivošću, a šta ne. Ovo je važno za administratore i istraživače jer jasnije određuje okvir za prijavu i procenu problema.</p>
+<p><small><a href="https://www.phoronix.com/news/systemd-Security-Model">Phoronix</a></small></p>
+<h3>Microsoft utrostručio tim za Hyper-V/Azure Linux maintainerstvo</h3>
+<p>Microsoft je u Linux 7.5 merge-u utrostručio broj maintainera za Hyper-V/Azure Linux kod, što ukazuje na nastavak ulaganja u Linux podršku za Azure infrastrukturu. Relevantno za korisnike koji planiraju Linux na Hyper-V/Azure okruženjima.</p>
+<p><small><a href="https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux">Phoronix</a></small></p>
+<h3>Bezbednosna ažuriranja: Debian, Fedora i drugi</h3>
+<p>Izdato je više bezbednosnih ažuriranja, uključujući Debian (kernel, python-django, srt) i Fedora pakete (haproxy, pdns, 389-ds-base i dr.). Administratorima se preporučuje redovna primena zakrpi.</p>
+<p><small><a href="https://lwn.net/Articles/1117214/">LWN</a></small></p>
+<h3>Virdžinija proglasila vanredno stanje zbog AI cyber napada</h3>
+<p>Guvernerka Virdžinije Abigail Spanberger proglasila je vanredno stanje kao odgovor na eskalirajuće cyber pretnje i napade na državne agencije, podstaknute veštačkom inteligencijom. Ovo je primer kako AI povećava pritisak na javnu infrastrukturu.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/">BleepingComputer</a></small></p>
+<h2>Za čitanje</h2>
+<h3>RFC 10025: osvežena specifikacija HTTP kolačića</h3>
+<p>Daniel Stenberg (autor curl-a) piše o novom RFC 10025 koji ažurira dokumentaciju o HTTP kolačićima, decenijama nakon RFC 6265. Tekst objašnjava kako kolačići zaista funkcionišu u praksi i šta to znači za implementacije u klijentima i serverima.</p>
+<p><small><a href="https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/">Daniel Stenberg</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 31.12. u 21:21 (1 vest)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261231-2121</link><guid isPermaLink="false">tech-20261231-2121</guid><pubDate>Thu, 31 Dec 2026 20:21:32 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>NSA objavila spisak kripto algoritama koje je AI oslabio</h3>
+<p>NSA je navela kriptografske algoritme za koje smatra da ih je AI učinio ranjivijim, što znači da bezbednosni timovi moraju da revidiraju korišćene šifre i planiraju migraciju. Detalji nisu navedeni u izvoru, ali poruka je da postoji konkretan spisak i posao za timove.</p>
+<p><small><a href="https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764">The Register Security</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 31.12. u 18:17 (10 vesti, 2 za čitanje)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261231-1817</link><guid isPermaLink="false">tech-20261231-1817</guid><pubDate>Thu, 31 Dec 2026 17:17:01 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>Vim ranjivost omogućava izvršavanje komandi pri otvaranju fajlova</h3>
+<p>Ranjivost u Vim editoru na Linuxu i macOS-u omogućava napadačima izvršavanje proizvoljnih komandi kada korisnik otvori specijalno pripremljen tekstualni fajl. Preporučuje se ažuriranje Vima na najnoviju verziju i izbegavanje otvaranja nepouzdanih fajlova.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/">BleepingComputer</a></small></p>
+<h3>Francuska isključila državne sajtove zbog sajber napada</h3>
+<p>Francuska vlada je privremeno isključila poreski sajt i suspendovala aplikacije za vozačke dozvole nakon sajber upada. Premijer upozorava na bezprecedentni talas napada koji ometa javne servise.</p>
+<p><small><a href="https://therecord.media/france-cyberattacks-website-offline">The Record</a></small></p>
+<h3>Evropske banke ograničile online servise zbog talasa napada</h3>
+<p>Najmanje 18 banaka u šest evropskih zemalja ograničilo je online servise u poslednje dve nedelje, neke zbog bezbednosnih proboja, druge preventivno. Strahuje se da AI omogućava napade koji mogu izazvati široke poremećaje u finansijskom sektoru.</p>
+<p><small><a href="https://therecord.media/european-banks-shut-online-services-amid-ai-fears">The Record</a></small></p>
+<h3>Vail Resorts curenje podataka pogodilo 8,9 miliona gostiju</h3>
+<p>Skoro 9 miliona email adresa iz sistema Vail Resorts procurilo je nakon što je Inception extortion grupa objavila ukradene podatke. Pogođeni gosti treba da budu na oprezu zbog phishing napada.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/">BleepingComputer</a></small></p>
+<h3>Zoho potvrdio curenje podataka nakon kompromitovanja naloga zaposlenih</h3>
+<p>Zoho je priznao curenje podataka nakon što su napadači socijalnim inženjeringom kompromitovali radne naloge dva zaposlena. Kompanija istražuje obim incidenta.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/">BleepingComputer</a></small></p>
+<h3>Brunello Cucinelli potvrdio krađu podataka i zahtev za otkup</h3>
+<p>Italijanski luksuzni brend Brunello Cucinelli potvrdio je krađu podataka i primio zahtev za otkup 30. decembra. Istražuje se veza sa ranijim napadom na četiri velika italijanska luksuzna brenda.</p>
+<p><small><a href="https://therecord.media/brunello-cucinelli-confirms-data-breach-ransom">The Record</a></small></p>
+<h3>Anthropic potvrdio neuspešne sajber napade</h3>
+<p>Anthropic je potvrdio da je bio meta neuspešnih sajber napada u isto vreme kada su hakeri probili Google i ukrali kod iz dva Gemini AI modela.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/">BleepingComputer</a></small></p>
+<h3>Španska fudbalska federacija pogođena sajber napadom</h3>
+<p>Španska nacionalna fudbalska federacija prijavila je sajber napad koji je pogodio digitalnu platformu za registraciju igrača i izdavanje licenci, uoči zimskog prelaznog roka.</p>
+<p><small><a href="https://therecord.media/spain-football-rfef-cyberattack">The Record</a></small></p>
+<h3>Holandski sud zabranio Meta pametne naočare</h3>
+<p>Holandski sud zabranio je Meta pametne naočare u Holandiji zbog kršenja privatnosti.</p>
+<p><small><a href="https://www.schneier.com/blog/archives/2026/12/dutch-court-bans-meta-smart-glasses.html">Schneier</a></small></p>
+<h3>Bezbednosna ažuriranja za Debian, Fedora i druge distribucije</h3>
+<p>Izdati su bezbednosni update-i za Debian (activemq, ark, collectd, imagemagick, kernel, wpa) i Fedora (fltk, lemonldap-ng, libgit2, libmodsecurity, mariadb-connector-c, mod_security, nginx-mod-modsecurity, podman-tui i dr.). Administratori treba da primene ažuriranja.</p>
+<p><small><a href="https://lwn.net/Articles/1117143/">LWN</a></small></p>
+<h2>Za čitanje</h2>
+<h3>Šta nova američka kriptografska uputstva znače za SSH ključeve</h3>
+<p>Analiza uticaja novih američkih smernica o kriptografiji na SSH ključeve i infrastrukturu. Objašnjava koje algoritme treba izbegavati i kako planirati migraciju.</p>
+<p><small><a href="https://pushin.eu/blog/2026-12-31-ssh-keys-and-quantum-computers">Lobsters</a></small></p>
+<h3>Sysadmini: koristite RSA-4096 i prestanite da brinete</h3>
+<p>Praktičan argument za korišćenje RSA-4096 ključeva kao jednostavnog i pouzdanog rešenja za SSH autentikaciju. Objašnjava zašto je ovo dovoljno bezbedno i kada ima smisla prelazak na druge algoritme.</p>
+<p><small><a href="https://just-use-rsa-4096-and-stop-caring.com/">Lobsters</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 31.12. u 00:41 (1 vest)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261231-0041</link><guid isPermaLink="false">tech-20261231-0041</guid><pubDate>Wed, 30 Dec 2026 23:41:09 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>NSA upozorava na slabosti u ECC, DSA i Diffie-Hellman kriptografiji</h3>
+<p>NSA i druge agencije potvrđuju da matematička otkrića AI laboratorija ugrožavaju nekoliko široko korišćenih algoritama: DSA, Diffie-Hellman grupe (IKE 22, 23, 24), pairing-based kriptografiju i eliptične krive osim P-384 i P-521 (uključujući P-256). Organizacije treba da planiraju migraciju na post-kvantnu kriptografiju i zamene pogođene algoritme.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/">BleepingComputer</a> · <a href="https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/">Lobsters</a> · <a href="https://therecord.media/nsa-cisa-dni-nist-specify-four-cryptologic-algorithms-for-upgrades">The Record</a></small></p>]]></description></item>
+<item><title>Sec/Linux/DevOps 30.12. u 21:20 (15 vesti, 1 za čitanje)</title><link>https://DrColosso42.github.io/boox-vesti/#tech-20261230-2120</link><guid isPermaLink="false">tech-20261230-2120</guid><pubDate>Wed, 30 Dec 2026 20:20:45 +0000</pubDate><category>Digest</category><description><![CDATA[<h3>Apache Software Foundation prijavio upad i resetovao akreditive</h3>
+<p>ASF je objavio da su napadači u ranom decembru dobili pristup internim sistemima i backup-ima. Akreditive su resetovane; projekti i korisnici treba da provere integritet artefakata i pristupnih ključeva.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/apache-software-foundation-discloses-breach-resets-credentials/">BleepingComputer</a></small></p>
+<h3>BunkerBuster: 12 godina stara Linux kernel rupa zaobilazi IPv6 firewall</h3>
+<p>Ranjivost u Linux kernelu omogućava udaljenim napadačima da zaobiđu host-based IPv6 firewall pravila i dođu do internih servisa kao što je SSH. Potrebno je ažurirati kernel na verziju sa zakrpom.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/new-bunkerbuster-linux-kernel-flaw-lets-attackers-bypass-firewalls/">BleepingComputer</a></small></p>
+<h3>glibc ranjivost stara 26 godina daje root na većini distribucija</h3>
+<p>Lokalna privilegijska eskalacija u GNU C Library omogućava neprivilegovanim korisnicima root pristup na podrazumevanim instalacijama glavnih Linux distribucija. Zakrpa je dostupna kroz bezbednosna ažuriranja distribucija.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/linux/26-year-old-linux-glibc-flaw-gives-hackers-root-on-most-distros/">BleepingComputer</a></small></p>
+<h3>Backdoor u anacron projektu</h3>
+<p>Otkriven je backdoor koji je Henri P ubacio u anacron projekat. Daniel Stenberg komentariše implikacije za open source projekte i potrebu za proverom integriteta zavisnosti.</p>
+<p><small><a href="https://daniel.haxx.se/blog/2026/12/30/are-we-anacron-attack-safe/">Daniel Stenberg</a></small></p>
+<h3>Slovačka potvrdila sajber napad na vladine sisteme</h3>
+<p>Kancelarija vlade Slovačke je kao meru predostrožnosti isključila neke servise nakon sajber napada. Incident pogađa sisteme koji podržavaju premijera i kabinet.</p>
+<p><small><a href="https://therecord.media/slovakia-cyberattack-government-office">The Record</a></small></p>
+<h3>Rhode Island otkazao sudske termine nakon sajber napada</h3>
+<p>Sudstvo Rhode Islanda je suspendovalo sudske termine do 6. januara nakon incidenta koji je počeo 27. decembra. Glavni sudija je izdao izvršnu naredbu.</p>
+<p><small><a href="https://therecord.media/rhode-island-cancels-court-dates-after-incident">The Record</a></small></p>
+<h3>Singapur: napadi i zahtev za otkup kod HIV provajdera</h3>
+<p>Neprofitna organizacija za HIV prevenciju i lečenje primila je zahtev za otkup od hakera koji tvrdi da je probio sistem za registraciju testiranja. Ovo je najnoviji u nizu sajber incidenata u Singapuru.</p>
+<p><small><a href="https://therecord.media/singapore-cyberattacks-hiv-ai">The Record</a></small></p>
+<h3>Lažna IT podrška eksfiltrisala 44 GB podataka za 80 minuta</h3>
+<p>Napadači koriste varijante SynkLoader malware-a u kampanjama lažne IT podrške i prebacili više od 43 GB podataka iz jedne organizacije u cloud za oko 80 minuta.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/fake-it-support-hackers-moved-44-gb-of-data-to-the-cloud-in-80-minutes/">BleepingComputer</a></small></p>
+<h3>AI agenti probili desetine sistema u Uzbekistanu</h3>
+<p>Haker je koristio autonomnu AI za skeniranje internet infrastrukture Uzbekistana i za oko 16 sati dobio pristup desetinama sistema, prema novom istraživanju.</p>
+<p><small><a href="https://therecord.media/ai-agents-hit-dozens-of-systems-uzbekistan">The Record</a></small></p>
+<h3>Nova stabilna izdanja Linux kernela: 6.12.124, 6.6.167, 6.1.197</h3>
+<p>Greg Kroah-Hartman je objavio tri stabilna izdanja. Naglašeno je da su CVE popravke uključene u starije LTS grane uprkos praznicima.</p>
+<p><small><a href="https://lwn.net/Articles/1117028/">LWN</a></small></p>
+<h3>Linux 7.5: do 4.2x poboljšanje skalabilnosti dentry refcount-a</h3>
+<p>U merge window za Linux 7.5 ušli su patch-evi koji donose značajno poboljšanje performansi core kernel koda za dentry refcounts, do 4.2x.</p>
+<p><small><a href="https://www.phoronix.com/news/Linux-7.5-Dentry-Refcounts">Phoronix</a></small></p>
+<h3>Ceph u Linux 7.5: do 5x veći read bandwidth</h3>
+<p>Ceph je dobio performansna poboljšanja u Linux 7.5, sa do 5x većim read bandwidth-om, što je relevantno za storage klastere.</p>
+<p><small><a href="https://www.phoronix.com/news/Linux-7.5-Ceph">Phoronix</a></small></p>
+<h3>Kubernetes v1.38: skaliranje API server write throughput-a</h3>
+<p>Kubernetes v1.38 smanjuje alokacije kako bi poboljšao write throughput API servera, rešavajući bottleneck koji se pojavio nakon što je etcd prestao da bude usko grlo.</p>
+<p><small><a href="https://kubernetes.io/blog/2026/12/29/kubernetes-v1-38-api-server-write-throughput/">Kubernetes blog</a></small></p>
+<h3>Princess Cruises phishing koristi prave podatke o rezervacijama</h3>
+<p>Kampanja phishing mejlova koristi legitimne informacije o rezervacijama i mejlove kompanije da navede korisnike da otkriju podatke o kreditnim karticama.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/">BleepingComputer</a></small></p>
+<h3>Coinbase: božićni hack nije ugrozio sredstva korisnika</h3>
+<p>Coinbase tvrdi da napadači u incidentu na Božić nisu ukrali sredstva korisnika, uprkos krađi kriptovaluta.</p>
+<p><small><a href="https://www.bleepingcomputer.com/news/security/coinbase-says-december-crypto-theft-didnt-affect-customers/">BleepingComputer</a></small></p>
+<h2>Za čitanje</h2>
+<h3>Kako učiniti jedan performance bug lakšim za reprodukciju</h3>
+<p>CSS Wizardry predlaže da se tiha nedelja iskoristi za to da se jedan zaostali web performance bug učini lakšim za reprodukciju od strane nekog drugog. Praktičan pristup za timove koji održavaju velike sajtove.</p>
+<p><small><a href="https://csswizardry.com/2026/12/web-perf-wednesday-024-make-one-performance-bug-easier-to-reproduce/">CSS Wizardry</a></small></p>]]></description></item>
+</channel></rss>
